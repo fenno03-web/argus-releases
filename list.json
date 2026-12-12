@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-12T13:18:27Z",
+    "generated":  "2026-12-12T13:23:05Z",
     "apps":  [
                  {
                      "id":  "hermes",
@@ -53,6 +53,25 @@
                                     "sha256":  "014ead34eae70dbc69f641649bc087c6af8756f2a095e03af989dea6d1a0dc2d",
                                     "size":  72885820,
                                     "exe":  "ARGUS Orion.exe",
+                                    "keep":  [
+
+                                             ]
+                                }
+                 },
+                 {
+                     "id":  "tartarus",
+                     "name":  "ARGUS Tartarus",
+                     "description":  "Automatische showfile-kluis voor live productie",
+                     "process":  "ARGUS Tartarus",
+                     "stable":  {
+                                    "version":  "1.0.0",
+                                    "date":  "2026-12-12",
+                                    "notes":  "ARGUS Tartarus 1.0.0",
+                                    "kind":  "zip",
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/tartarus-v1.0.0/tartarus-1.0.0-win-x64.zip",
+                                    "sha256":  "11477a295ae0e6b6dc797f9978e89f3932872f1ce2519225a13c64afc78f4563",
+                                    "size":  4684756,
+                                    "exe":  "ARGUS Tartarus.exe",
                                     "keep":  [
 
                                              ]
