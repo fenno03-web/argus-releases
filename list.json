@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-12T13:32:37Z",
+    "generated":  "2026-12-12T15:15:04Z",
     "apps":  [
                  {
                      "id":  "cerberus",
@@ -83,13 +83,13 @@
                      "description":  "Lampen richten en focussen vanaf laptop, handheld en telefoon",
                      "process":  "ARGUS Orion",
                      "stable":  {
-                                    "version":  "1.2.0",
+                                    "version":  "1.3.0",
                                     "date":  "2026-12-12",
-                                    "notes":  "ARGUS Orion 1.2.0",
+                                    "notes":  "Orion 1.3.0: knop Test Chimp (Tech \u003e Chimp), ARGUS NET-lijst",
                                     "kind":  "zip",
-                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/orion-v1.2.0/orion-1.2.0-win-x64.zip",
-                                    "sha256":  "014ead34eae70dbc69f641649bc087c6af8756f2a095e03af989dea6d1a0dc2d",
-                                    "size":  72885820,
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/orion-v1.3.0/orion-1.3.0-win-x64.zip",
+                                    "sha256":  "d60e0158c4f530e18167f80493358f89f169b147beae2bd3c8c64c16020c2db2",
+                                    "size":  73117000,
                                     "exe":  "ARGUS Orion.exe",
                                     "keep":  [
 
