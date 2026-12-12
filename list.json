@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-12T13:23:05Z",
+    "generated":  "2026-12-12T13:25:31Z",
     "apps":  [
                  {
                      "id":  "hermes",
@@ -16,6 +16,25 @@
                                     "sha256":  "f072a1e8daa63f2f68993724c82068d43db50654bbdebfe85d897bdb7bdef713",
                                     "size":  71583865,
                                     "exe":  "ARGUS Hermes.exe",
+                                    "keep":  [
+
+                                             ]
+                                }
+                 },
+                 {
+                     "id":  "hyperion",
+                     "name":  "ARGUS Hyperion",
+                     "description":  "ARGUS Hyperion",
+                     "process":  "ARGUS Hyperion",
+                     "stable":  {
+                                    "version":  "0.1.0",
+                                    "date":  "2026-12-12",
+                                    "notes":  "ARGUS Hyperion 0.1.0",
+                                    "kind":  "zip",
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/hyperion-v0.1.0/hyperion-0.1.0-win-x64.zip",
+                                    "sha256":  "508cfd6b64ce8d0aa59130c20d33cc0ecdbb31d0f2b92f0cf5b40d6538edc8a3",
+                                    "size":  9336749,
+                                    "exe":  "ARGUS Hyperion.exe",
                                     "keep":  [
 
                                              ]
