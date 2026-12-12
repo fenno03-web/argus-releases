@@ -1,7 +1,26 @@
 {
     "format":  1,
-    "generated":  "2026-12-12T13:29:14Z",
+    "generated":  "2026-12-12T13:32:37Z",
     "apps":  [
+                 {
+                     "id":  "cerberus",
+                     "name":  "ARGUS Cerberus",
+                     "description":  "Netwerkmonitor voor evenementen- en verhuurnetwerken",
+                     "process":  "ARGUS Cerberus",
+                     "stable":  {
+                                    "version":  "1.3.0",
+                                    "date":  "2026-12-12",
+                                    "notes":  "Cerberus 1.3.0: zwart/rode look, About/Licentie (F1), ARGUS NET-status, statusbalk",
+                                    "kind":  "zip",
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/cerberus-v1.3.0/cerberus-1.3.0-win-x64.zip",
+                                    "sha256":  "4690c195620791e36367142b0e07dd764891bc16b90ff11018378b96c7ae681c",
+                                    "size":  6674459,
+                                    "exe":  "ARGUS Cerberus.exe",
+                                    "keep":  [
+
+                                             ]
+                                }
+                 },
                  {
                      "id":  "hermes",
                      "name":  "ARGUS Hermes",
