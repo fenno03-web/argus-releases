@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-13T13:46:50Z",
+    "generated":  "2026-12-13T13:50:59Z",
     "apps":  [
                  {
                      "id":  "cerberus",
@@ -121,13 +121,13 @@
                      "description":  "Geluid meten en inregelen",
                      "process":  "ARGUS Stentor",
                      "stable":  {
-                                    "version":  "1.3",
-                                    "date":  "2026-12-12",
-                                    "notes":  "ARGUS Stentor 1.3",
+                                    "version":  "1.4.1",
+                                    "date":  "2026-12-13",
+                                    "notes":  "ARGUS-stijl en kleine fixes",
                                     "kind":  "zip",
-                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/stentor-v1.3/stentor-1.3-win-x64.zip",
-                                    "sha256":  "1debd9590fd930aa1922734d650568c245bae8c0fdd23d7094736657611989a9",
-                                    "size":  83926596,
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/stentor-v1.4.1/stentor-1.4.1-win-x64.zip",
+                                    "sha256":  "016a630fe4a3d2651d390210d6ec5f0e3238d6b1bf7b3f8dce3e8d2c616483c9",
+                                    "size":  84338671,
                                     "exe":  "ARGUS Stentor.exe",
                                     "keep":  [
 
