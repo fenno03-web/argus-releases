@@ -1,7 +1,26 @@
 {
     "format":  1,
-    "generated":  "2026-12-13T13:55:46Z",
+    "generated":  "2026-12-13T15:15:48Z",
     "apps":  [
+                 {
+                     "id":  "argusnet",
+                     "name":  "ARGUS NET",
+                     "description":  "Verbindt alle ARGUS apps en apparaten op het netwerk",
+                     "process":  "ARGUS NET",
+                     "stable":  {
+                                    "version":  "0.2.0",
+                                    "date":  "2026-12-13",
+                                    "notes":  "Eerste versie: ARGUS NET hub met logo",
+                                    "kind":  "zip",
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/argusnet-v0.2.0/argusnet-0.2.0-win-x64.zip",
+                                    "sha256":  "6d90f02a914a798aaffbc9e8786bb75b9391b79074e907e38b40e497f477123b",
+                                    "size":  3315280,
+                                    "exe":  "ARGUS NET.exe",
+                                    "keep":  [
+
+                                             ]
+                                }
+                 },
                  {
                      "id":  "cerberus",
                      "name":  "ARGUS Cerberus",
