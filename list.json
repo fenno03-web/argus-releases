@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-13T13:41:06Z",
+    "generated":  "2026-12-13T13:46:50Z",
     "apps":  [
                  {
                      "id":  "cerberus",
@@ -16,6 +16,25 @@
                                     "sha256":  "2d0dfa741487f1ea2cf3b65d795254f939d90b374840f7ca3a5b95651618981a",
                                     "size":  6742629,
                                     "exe":  "ARGUS Cerberus.exe",
+                                    "keep":  [
+
+                                             ]
+                                }
+                 },
+                 {
+                     "id":  "chronos",
+                     "name":  "ARGUS Chronos",
+                     "description":  "Stageklokken, timetables en live berichten voor de show",
+                     "process":  "ARGUS Chronos",
+                     "stable":  {
+                                    "version":  "0.28.1",
+                                    "date":  "2026-12-13",
+                                    "notes":  "Stabiliteit: herstart bij crash, foutlog in Hulp",
+                                    "kind":  "zip",
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/chronos-v0.28.1/chronos-0.28.1-win-x64.zip",
+                                    "sha256":  "cf93fb1e4ec94e062cbb434a7392967cf669f8f9c4fe0d4b3be91a27d56b3328",
+                                    "size":  113199292,
+                                    "exe":  "ARGUS Chronos.exe",
                                     "keep":  [
 
                                              ]
