@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-13T13:38:56Z",
+    "generated":  "2026-12-13T13:41:06Z",
     "apps":  [
                  {
                      "id":  "cerberus",
@@ -121,13 +121,13 @@
                      "description":  "Automatische showfile-kluis voor live productie",
                      "process":  "ARGUS Tartarus",
                      "stable":  {
-                                    "version":  "1.0.0",
-                                    "date":  "2026-12-12",
-                                    "notes":  "ARGUS Tartarus 1.0.0",
+                                    "version":  "1.1.1",
+                                    "date":  "2026-12-13",
+                                    "notes":  "Windows-namen veilig, updates",
                                     "kind":  "zip",
-                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/tartarus-v1.0.0/tartarus-1.0.0-win-x64.zip",
-                                    "sha256":  "11477a295ae0e6b6dc797f9978e89f3932872f1ce2519225a13c64afc78f4563",
-                                    "size":  4684756,
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/tartarus-v1.1.1/tartarus-1.1.1-win-x64.zip",
+                                    "sha256":  "36769520327afecc0f679a687208e40e8bdbd87998c54d9f5bbefa37b94c70bd",
+                                    "size":  4938967,
                                     "exe":  "ARGUS Tartarus.exe",
                                     "keep":  [
 
