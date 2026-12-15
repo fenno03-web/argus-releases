@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-15T01:41:27Z",
+    "generated":  "2026-12-13T15:15:48Z",
     "apps":  [
                  {
                      "id":  "argusnet",
@@ -121,13 +121,13 @@
                      "description":  "Lampen richten en focussen vanaf laptop, handheld en telefoon",
                      "process":  "ARGUS Orion",
                      "stable":  {
-                                    "version":  "1.5.0",
-                                    "date":  "2026-12-15",
-                                    "notes":  "Chimp-feedback (echte encoderwaarden, highlight/blind), subselectie ALL/ODD/HALF/INV/BLIND.",
+                                    "version":  "1.3.4",
+                                    "date":  "2026-12-13",
+                                    "notes":  "Stabieler, Chimp-test",
                                     "kind":  "zip",
-                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/orion-v1.5.0/orion-1.5.0-win-x64.zip",
-                                    "sha256":  "85e189b603446b8094868e10411a50055989a2b63a9df09d237ceb2c2ede4d0a",
-                                    "size":  73169272,
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/orion-v1.3.4/orion-1.3.4-win-x64.zip",
+                                    "sha256":  "cdcd34f9932c2d5468665d07a867c5d708a5849aeb167dc7b7dfe6f437c36c6f",
+                                    "size":  73125970,
                                     "exe":  "ARGUS Orion.exe",
                                     "keep":  [
 
