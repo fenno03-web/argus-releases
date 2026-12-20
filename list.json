@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-13T15:15:48Z",
+    "generated":  "2026-12-20T02:19:40Z",
     "apps":  [
                  {
                      "id":  "argusnet",
@@ -104,13 +104,13 @@
                      "registry":  "ARGUS Metron",
                      "process":  "argus-metron",
                      "beta":  {
-                                  "version":  "2.0.0-beta.31",
-                                  "date":  "2026-12-02",
-                                  "notes":  "ARGUS Metron 2.0.0-beta.31",
+                                  "version":  "2.0.0-beta.61",
+                                  "date":  "2026-12-20",
+                                  "notes":  "ARGUS NET-netwerkcode invullen op het TIMECODE-scherm; verbindt zodra de 6 tekens er staan",
                                   "kind":  "installer",
-                                  "url":  "https://github.com/fenno03-web/argus-metron-releases/releases/download/v2.0.0-beta.31/ARGUS-Metron_2.0.0-beta.31_x64-setup.exe",
-                                  "sha256":  "45426c3fb386322dc752cd45153e5c82cc5deab45047a7df5e1792c5a6775e26",
-                                  "size":  104679719,
+                                  "url":  "https://github.com/fenno03-web/argus-metron-releases/releases/download/v2.0.0-beta.61/ARGUS-Metron_2.0.0-beta.61_x64-setup.exe",
+                                  "sha256":  "a0ac773b154f27f50c0f36d5191733eecf31fd2daf308533c29fa008f105b749",
+                                  "size":  106647679,
                                   "exe":  "argus-metron.exe",
                                   "args":  "/S"
                               }
