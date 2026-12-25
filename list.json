@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-25T23:22:25Z",
+    "generated":  "2026-12-25T23:24:39Z",
     "apps":  [
                  {
                      "id":  "aion",
@@ -159,13 +159,13 @@
                      "description":  "Geluid meten en inregelen",
                      "process":  "ARGUS Stentor",
                      "stable":  {
-                                    "version":  "1.4.1",
-                                    "date":  "2026-12-13",
-                                    "notes":  "ARGUS-stijl en kleine fixes",
+                                    "version":  "1.5.1",
+                                    "date":  "2026-12-26",
+                                    "notes":  "Start 1 tot 2 seconden sneller (nu een map)",
                                     "kind":  "zip",
-                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/stentor-v1.4.1/stentor-1.4.1-win-x64.zip",
-                                    "sha256":  "016a630fe4a3d2651d390210d6ec5f0e3238d6b1bf7b3f8dce3e8d2c616483c9",
-                                    "size":  84338671,
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/stentor-v1.5.1/stentor-1.5.1-win-x64.zip",
+                                    "sha256":  "604cbc811a1cc89e54649995b74170d19c099200a17338fd7ad6a8bf67b01f14",
+                                    "size":  94270834,
                                     "exe":  "ARGUS Stentor.exe",
                                     "keep":  [
 
