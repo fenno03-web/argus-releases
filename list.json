@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-20T02:19:40Z",
+    "generated":  "2026-12-25T23:07:17Z",
     "apps":  [
                  {
                      "id":  "argusnet",
@@ -65,13 +65,13 @@
                      "description":  "Al je ARGUS apps en updates op één plek",
                      "process":  "ARGUS Hermes",
                      "stable":  {
-                                    "version":  "1.0.1",
-                                    "date":  "2026-12-13",
-                                    "notes":  "Kleine fixes",
+                                    "version":  "1.0.4",
+                                    "date":  "2026-12-26",
+                                    "notes":  "Sneller verversen van de app-lijst",
                                     "kind":  "zip",
-                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/hermes-v1.0.1/hermes-1.0.1-win-x64.zip",
-                                    "sha256":  "45373d674d70eedfc011fe830070029c166422731ac31c5352ec09b70dc2748a",
-                                    "size":  71588497,
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/hermes-v1.0.4/hermes-1.0.4-win-x64.zip",
+                                    "sha256":  "2157bf23db1af102a0f5d5453fcbc97315a6d1052faf32528de956ba90ffcf85",
+                                    "size":  71594814,
                                     "exe":  "ARGUS Hermes.exe",
                                     "keep":  [
 
