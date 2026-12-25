@@ -1,7 +1,26 @@
 {
     "format":  1,
-    "generated":  "2026-12-25T23:10:47Z",
+    "generated":  "2026-12-25T23:16:13Z",
     "apps":  [
+                 {
+                     "id":  "aion",
+                     "name":  "ARGUS AION",
+                     "description":  "Showcontrol: cues, audio, video en timecode voor de show",
+                     "process":  "ARGUS AION",
+                     "stable":  {
+                                    "version":  "0.3.1",
+                                    "date":  "2026-12-26",
+                                    "notes":  "Opslaan en autosave bevriezen het scherm niet meer",
+                                    "kind":  "zip",
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/aion-v0.3.1/aion-0.3.1-win-x64.zip",
+                                    "sha256":  "3600577cd40bf54415d48776adfd29ac0cf07902cb687b76f2da9c821f076b2f",
+                                    "size":  5616155,
+                                    "exe":  "ARGUS AION.exe",
+                                    "keep":  [
+
+                                             ]
+                                }
+                 },
                  {
                      "id":  "argusnet",
                      "name":  "ARGUS NET",
