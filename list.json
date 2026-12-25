@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-25T23:16:13Z",
+    "generated":  "2026-12-25T23:18:20Z",
     "apps":  [
                  {
                      "id":  "aion",
@@ -103,13 +103,13 @@
                      "description":  "ARGUS Hyperion",
                      "process":  "ARGUS Hyperion",
                      "stable":  {
-                                    "version":  "0.1.0",
-                                    "date":  "2026-12-12",
-                                    "notes":  "ARGUS Hyperion 0.1.0",
+                                    "version":  "0.2.1",
+                                    "date":  "2026-12-26",
+                                    "notes":  "3D-weergave tekent alleen als er iets beweegt",
                                     "kind":  "zip",
-                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/hyperion-v0.1.0/hyperion-0.1.0-win-x64.zip",
-                                    "sha256":  "508cfd6b64ce8d0aa59130c20d33cc0ecdbb31d0f2b92f0cf5b40d6538edc8a3",
-                                    "size":  9336749,
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/hyperion-v0.2.1/hyperion-0.2.1-win-x64.zip",
+                                    "sha256":  "8fd81e54d0a53c1b7e5ca8e76044ca1a0104c0c869de2e5cea0b8f01ff4db356",
+                                    "size":  9458054,
                                     "exe":  "ARGUS Hyperion.exe",
                                     "keep":  [
 
