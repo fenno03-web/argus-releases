@@ -1,6 +1,6 @@
 {
     "format":  1,
-    "generated":  "2026-12-25T23:18:20Z",
+    "generated":  "2026-12-25T23:20:16Z",
     "apps":  [
                  {
                      "id":  "aion",
@@ -186,6 +186,25 @@
                                     "sha256":  "36769520327afecc0f679a687208e40e8bdbd87998c54d9f5bbefa37b94c70bd",
                                     "size":  4938967,
                                     "exe":  "ARGUS Tartarus.exe",
+                                    "keep":  [
+
+                                             ]
+                                }
+                 },
+                 {
+                     "id":  "treehouse",
+                     "name":  "ARGUS Treehouse",
+                     "description":  "HUB voor Infinity Chimp G2/G3: Stream Deck, macro\u0027s en show-tools",
+                     "process":  "ARGUS Treehouse",
+                     "stable":  {
+                                    "version":  "2.1.1",
+                                    "date":  "2026-12-26",
+                                    "notes":  "Sneller open, minder data naar de iPad",
+                                    "kind":  "zip",
+                                    "url":  "https://github.com/fenno03-web/argus-releases/releases/download/treehouse-v2.1.1/treehouse-2.1.1-win-x64.zip",
+                                    "sha256":  "15d8db7e09d1ef8105935c0701ddca94c2e60ebe1725626e29c0c8e0ec170763",
+                                    "size":  9573288,
+                                    "exe":  "ARGUS Treehouse.exe",
                                     "keep":  [
 
                                              ]
